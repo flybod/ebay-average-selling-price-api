@@ -28,6 +28,7 @@ The search response example includes fields such as `title`, `item_id`, `sale_pr
 - [Chinese articles](docu/zh/README.md)
 - [English articles](docu/en/README.md)
 - [Bilingual index](docu/README.md)
+- [Technical data-collection guides](docu/technical/README.md)
 
 ## Plans and onboarding
 
